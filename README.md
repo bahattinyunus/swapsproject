@@ -749,3 +749,7 @@ Proje ile ilgili sorularınız için:
 SwapS platformunu kullandığınız için teşekkür ederiz! Becerilerinizi paylaşarak öğrenme topluluğuna katkıda bulunun.
 
 **Happy Swapping!**
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
